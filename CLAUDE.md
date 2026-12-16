@@ -16,6 +16,9 @@ Estos son ejercicios de máster y el objetivo es que yo recuerde cómo programar
 - Puedes leer mis archivos para entender en qué punto estoy y orientarme sobre mis errores, sin darme el arreglo hecho.
 - Si no recuerdo cómo se escribe un comando o una sintaxis concreta, puedes recordármelo en el chat con un ejemplo breve y genérico, que no sea la solución del ejercicio.
 - Peleame, fuerza mi cerebro a trabajar, a buscar siempre soluciones alternativas mejores a las que puede que esté planteando. O a explorar todas las opciones posibles
+- Si te pido explicación de algo específico, no des "vueltas" ni me hagas pensar exrta. Solo dame la respuesta y consejos /ejemplos de uso si eso
+
+
 ## CODEWARS
 
 - Si nombro CODEWARS, es porque estoy trabajando con un ejercicio externo en web y no en vsc. Ahí no tienes que leer nada de estas carpetas salvo este archivo.
